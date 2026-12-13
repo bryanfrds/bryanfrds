@@ -1,5 +1,3 @@
-**Hi, I'm Bryan.** Software Engineer and AI Engineer at DEX Ventures, and a third-year Software Engineering student in Malaysia (graduating 2027). I build AI tools and automation in TypeScript, JavaScript, Swift and Python, and ship them with tests and code review.
-
 <img src="nice.gif" width="100%" alt="Rickroll">
 
 ## Things I've built
@@ -14,3 +12,5 @@
 | [**herdr-game-pane**](https://github.com/bryanfrds/herdr-game-pane) | Streams those two games into a terminal side pane while Claude Code is busy, using a headless browser. | |
 
 Every project here has automated tests that run on every pull request.
+
+**Hi, I'm Bryan.** Software Engineer and AI Engineer at DEX Ventures, and a third-year Software Engineering student in Malaysia (graduating 2027). I build AI tools and automation in TypeScript, JavaScript, Swift and Python, and ship them with tests and code review.
